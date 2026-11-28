@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">MagicVoice Local</string>
+    <style name="AppTheme" parent="android:style/Theme.Material.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:windowBackground">#102027</item>
+        <item name="android:colorAccent">#80CBC4</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+</resources>

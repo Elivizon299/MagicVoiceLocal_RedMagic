@@ -1,0 +1,18 @@
+MV_1 {
+    global:
+        mv_api_version;
+        mv_create;
+        mv_destroy;
+        mv_warm_up;
+        mv_start;
+        mv_stop;
+        mv_set_effect;
+        mv_push;
+        mv_process;
+        mv_process_tap;
+        mv_disable_monitor;
+        mv_finish;
+        mv_render;
+        mv_playout_stats;
+    local: *;
+};
